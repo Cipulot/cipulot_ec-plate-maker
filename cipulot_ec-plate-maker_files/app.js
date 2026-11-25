@@ -394,7 +394,7 @@ const plateConfigs = [
           { value: "Bias_DE", en: "Bias DE" },
           { value: "Bias_R2", en: "Bias R2" },
           { value: "Caerdroia", en: "Caerdroia" },
-          { value: "Chamber", en: "Chamber" },
+          { value: "Chamber", en: "Chamber  (F12 only!)" },
           { value: "CLASSIC_TKL", en: "CLASSIC TKL" },
           { value: "EC_TKL_X", en: "EC TKL X & EC TKL X SE" },
           { value: "F1-8X", en: "F1-8X" },
