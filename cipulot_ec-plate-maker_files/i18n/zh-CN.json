@@ -88,7 +88,7 @@
   },
   "dynamicTranslations": [
     ["EC60X & EC60X SE - Tray Mount", "EC60X & EC60X SE - 船壳"],
-    ["TGR 910 (REQUIRES EC65X Rev 1.3 or higher OR Dyna65)", "TGR 910（需要 EC65X Rev 1.3 及以上版本，或 Dyna65）"],
+    ["TGR 910 (REQUIRES EC65X Rev 1.3 or higher OR DC65 OR Dyna65)", "TGR 910（需要 EC65X Rev 1.3 及以上版本，或 DC65，或 Dyna65）"],
     ["Dolice (NOTE: must use the EC Alice X PCB)", "Dolice（注意：必须搭配 EC Alice X PCB 使用）"],
     ["General OEM-Style", "通用 OEM 风格"],
     ["Dynacap Style", "DynaCap 风格"],
@@ -115,7 +115,7 @@
     ["Left Spacebar 2U", "左空格 2U"],
     ["F12 only!", "仅限 F12！"],
     ["F13 only!", "仅限 F13！"],
-    ["REQUIRES EC65X Rev 1.3 or higher OR Dyna65", "需要 EC65X Rev 1.3 及以上版本，或 Dyna65"],
+    ["REQUIRES EC65X Rev 1.3 or higher OR DC65 OR Dyna65", "需要 EC65X Rev 1.3 及以上版本，或 DC65，或 Dyna65"],
     ["NOTE: must use the EC Alice X PCB", "注意：必须搭配 EC Alice X PCB 使用"],
     ["Tray Mount", "船壳"],
     ["Housing", "底座"],

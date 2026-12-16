@@ -88,7 +88,7 @@
   },
   "dynamicTranslations": [
     ["EC60X & EC60X SE - Tray Mount", "EC60X / EC60X SE - トレイマウント"],
-    ["TGR 910 (REQUIRES EC65X Rev 1.3 or higher OR Dyna65)", "TGR 910（EC65X Rev 1.3 以上または Dyna65 が必要）"],
+    ["TGR 910 (REQUIRES EC65X Rev 1.3 or higher OR DC65 OR Dyna65)", "TGR 910（EC65X Rev 1.3 以上または DC65 または Dyna65 が必要）"],
     ["Dolice (NOTE: must use the EC Alice X PCB)", "Dolice（注意：EC Alice X PCB を使用してください）"],
     ["General OEM-Style", "汎用 OEM スタイル"],
     ["Dynacap Style", "DynaCap スタイル"],
@@ -115,7 +115,7 @@
     ["Left Spacebar 2U", "左スペースバー 2U"],
     ["F12 only!", "F12 のみ！"],
     ["F13 only!", "F13 のみ！"],
-    ["REQUIRES EC65X Rev 1.3 or higher OR Dyna65", "EC65X Rev 1.3 以上または Dyna65 が必要"],
+    ["REQUIRES EC65X Rev 1.3 or higher OR DC65 OR Dyna65", "EC65X Rev 1.3 以上または DC65 または Dyna65 が必要"],
     ["NOTE: must use the EC Alice X PCB", "注意：EC Alice X PCB を使用してください"],
     ["Tray Mount", "トレイマウント"],
     ["Housing", "ハウジング"],

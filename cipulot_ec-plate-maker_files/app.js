@@ -343,7 +343,7 @@ const plateConfigs = [
           { value: "IRON165", en: "IRON165" },
           { value: "Phi65", en: "Phi65" },
           { value: "SixtyFive_Mode", en: "SixtyFive Mode" },
-          { value: "TGR_910", en: "TGR 910 (REQUIRES EC65X Rev 1.3 or higher OR Dyna65)" },
+          { value: "TGR_910", en: "TGR 910 (REQUIRES EC65X Rev 1.3 or higher OR DC65 OR Dyna65)" },
         ],
       },
       enter: { en: "Enter", layout: "dense", options: commonOptions.enter },
