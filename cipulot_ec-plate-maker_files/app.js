@@ -252,6 +252,7 @@ const plateConfigs = [
           { value: "EC60X_Tray_Mount", en: "EC60X & EC60X SE - Tray Mount" },
           { value: "ECRX", en: "ECRX" },
           { value: "Frog_Mini", en: "Frog Mini" },
+          { value: "Glare60", en: "Glare60" },
           { value: "H2H", en: "H2H" },
           { value: "Hiya", en: "Hiya" },
           { value: "IRON160", en: "IRON160" },
