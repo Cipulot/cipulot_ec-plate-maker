@@ -88,6 +88,7 @@
   },
   "dynamicTranslations": [
     ["EC60X & EC60X SE - Tray Mount", "EC60X & EC60X SE - 船壳"],
+    ["Glare60 FE (Beware: Glare 60 and Glare60 FE have different mounting style)", "Glare60 FE（注意：Glare 60 和 Glare60 FE 的安装方式不同）"],
     ["TGR 910 (REQUIRES EC65X Rev 1.3 or higher OR DC65 OR Dyna65)", "TGR 910（需要 EC65X Rev 1.3 及以上版本，或 DC65，或 Dyna65）"],
     ["Dolice (NOTE: must use the EC Alice X PCB)", "Dolice（注意：必须搭配 EC Alice X PCB 使用）"],
     ["General OEM-Style", "通用 OEM 风格"],

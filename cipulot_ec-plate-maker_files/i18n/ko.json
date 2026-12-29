@@ -88,6 +88,7 @@
   },
   "dynamicTranslations": [
     ["EC60X & EC60X SE - Tray Mount", "EC60X / EC60X SE - 트레이 마운트"],
+    ["Glare60 FE (Beware: Glare 60 and Glare60 FE have different mounting style)", "Glare60 FE(주의: Glare 60과 Glare60 FE의 마운트 방식이 다릅니다)"],
     ["TGR 910 (REQUIRES EC65X Rev 1.3 or higher OR DC65 OR Dyna65)", "TGR 910(EC65X Rev 1.3 이상 또는 DC65 또는 Dyna65 필요)"],
     ["Dolice (NOTE: must use the EC Alice X PCB)", "Dolice(주의: EC Alice X PCB를 사용해야 합니다)"],
     ["General OEM-Style", "일반 OEM 스타일"],
